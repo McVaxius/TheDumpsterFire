@@ -8,22 +8,16 @@ Dalamud plugins for FINAL FANTASY XIV: party coordination, duty and treasure-map
 
 1. Install [XIVLauncher](https://github.com/goatcorp/FFXIVQuickLauncher), enable Dalamud in its settings, and launch the game through it.
 2. Type `/xlsettings` in game chat, open **Experimental**, and find **Custom Plugin Repositories**.
-3. Add **one** of the repository URLs below, click **+**, then **Save and Close**.
+3. Add the Aethertek repository URL below, click **+**, then **Save and Close**.
 4. Type `/xlplugins`, find the plugin by its name below, and install it. Follow that plugin's setup guide before starting automation.
 
-**Recommended: Aethertek's main repository**
+**Aethertek's plugin repository**
 
 ```text
 https://aethertek.io/x.json
 ```
 
-**Alternative: this repository's plugin feed**
-
-```text
-https://raw.githubusercontent.com/McVaxius/TheDumpsterFire/master/pluginmaster.json
-```
-
-Use only one feed to avoid duplicate repository entries. The shared feed also carries XA and community plugins; [the XA collection has its own feature guide](https://github.com/xa-io/MyDalamudPlugins).
+The Dumpster Fire mirror has been retired. If you added it in Dalamud, remove the old entry and use the Aethertek URL above. The feed also carries XA and community plugins. [XA collection guide](https://github.com/xa-io/MyDalamudPlugins)
 
 MOM, DhogNav, and Deep Ducking have free public hosts with separately granted functionality. Installing a host or supporting the project does not grant private access. Footballer's availability is also arranged through the community.
 
